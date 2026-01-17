@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+
+  background-image: url("./paw.png");
+  background-repeat: repeat;
+  background-size: 300px 300px;
+}
+
+h1 {
+  color: #333;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  max-width: 520px;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.product img {
+  width: 100%;
+  max-width: 320px;
+  display: block;
+  border-radius: 12px;
+  margin: 12px 0;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 8px 0 14px;
+}
+
+.buy {
+  display: inline-block;
+  padding: 10px 16px;
+  background: black;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+}
